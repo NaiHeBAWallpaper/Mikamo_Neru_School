@@ -43,7 +43,8 @@ const subtitleLocales = {
 	Chinese: 'zh-Hans',
 	TraditionalChinese: 'zh-Hant',
 	Japanese: 'ja',
-	Korean: 'ko'
+	Korean: 'ko',
+	Thai: 'th'
 };
 
 const CHARACTER = 'CH0280';
@@ -62,12 +63,12 @@ const AUDIO_DETAIL = [
 				"ん？どうかしたのか？"
 			],
 			English: [
-				"Ahahaha! So much good stuff around! I like it here, Sensei!",
+				"Oh! Look at this, Sensei! There's so much good stuff around!",
 				"Huh? What's with that look?"
 			],
 			Chinese: [
-				"哦，快看啊老师！这里好多好玩的东西啊！",
-				"嗯？怎么了？"
+				"哦！这儿什么都有！我还真挺喜欢这儿的，老师！",
+				"啊？干嘛这么盯着我看？"
 			],
 			TraditionalChinese: [
 				"哦！你看，老師！有好多東西耶！",
@@ -76,7 +77,8 @@ const AUDIO_DETAIL = [
 			Korean: [
 				"오! 이거 봐, 선생! 완전 별 게 다 있어!",
 				"응? 왜 그렇게 봐?"
-			]
+			],
+			Thai: ["อะฮ่าฮ่าฮ่า! ที่นี่มีทุกอย่างเลยแฮะ! ฉันถูกใจที่นี่จังเลยละ ครู!","หืม? อะไรกัน? ทำไมจ้องกันขนาดนั้นเลย?"]
 		}
 	},
 	{
@@ -90,8 +92,8 @@ const AUDIO_DETAIL = [
 				"I'm not C&C, or anyone's senior, right now."
 			],
 			Chinese: [
-				"啊，这个……就是说啦。",
-				"现在我不是C&C的成员，和老师也不是前辈后辈的关系吧。"
+				"啊~我还当你要说什么呢。那当然啦。",
+				"现在嘛，我既不是C&C的人，也不用摆什么前辈架子。"
 			],
 			TraditionalChinese: [
 				"啊～這個嘛……畢竟……",
@@ -100,7 +102,8 @@ const AUDIO_DETAIL = [
 			Korean: [
 				"아~. 난 또. 그야 당연하지.",
 				"지금은 C&C도 아니고, 선생과는 선후배 같은 관계도 아니잖아."
-			]
+			],
+			Thai: ["อ๋อ~ ฉันก็นึกว่าเรื่องอะไร มันก็แน่อยู่แล้วละ","ก็ตอนนี้ฉันไม่ใช่ทั้ง C&C แล้วก็ไม่ใช่รุ่นพี่ในโรงเรียนด้วยนี่นา"]
 		}
 	},
 	{
@@ -114,8 +117,8 @@ const AUDIO_DETAIL = [
 				"I don't have anyone to look after, so this much should be fine. Right?"
 			],
 			Chinese: [
-				"这里也没有熟人。",
-				"所以就现在，让我放松一下啦。"
+				"反正周围也没熟人，除了老师。",
+				"你说是不是？"
 			],
 			TraditionalChinese: [
 				"這裡也沒有認識的人嘛。",
@@ -124,7 +127,8 @@ const AUDIO_DETAIL = [
 			Korean: [
 				"여기에 아는 사람 같은 건 없고 말이야.",
 				"지금 정도는, 괜찮지 않냐고."
-			]
+			],
+			Thai: ["ที่นี่ก็ไม่มี ใครที่รู้จักด้วย","ไหนจะยังไม่มีเด็กๆ ที่ฉันต้องคอยดูแลอีก แบบนี้ถือว่าดีเลยไม่ใช่เหรอ? ว่ามั้ย?"]
 		}
 	},
 	{
@@ -138,8 +142,8 @@ const AUDIO_DETAIL = [
 				"Do you prefer the usual?"
 			],
 			Chinese: [
-				"还是说，果然……",
-				"像平时那样更好？"
+				"那不然呢？难道说……",
+				"你觉得我还是平时那样更好？"
 			],
 			TraditionalChinese: [
 				"還是說，你果然……",
@@ -148,7 +152,8 @@ const AUDIO_DETAIL = [
 			Korean: [
 				"아니면 뭐야, 혹시…….",
 				"평소처럼 하는 게 더 좋은가?"
-			]
+			],
+			Thai: ["หรือว่าครูคิดว่า...","ฉันคนเดิมดีกว่าเหรอ?"]
 		}
 	},
 	{
@@ -164,9 +169,9 @@ const AUDIO_DETAIL = [
 				"Let's get going! Over there next!"
 			],
 			Chinese: [
-				"哈哈，我就知道你会这么说！",
-				"不过，既然时间也没那么充裕……",
-				"差不多该出发了！接下来是那边！"
+				"哈哈！我就知道你会这么说！",
+				"那咱们就别在这儿废话了……",
+				"那边好像有什么新鲜玩意儿！走，咱们接着逛！"
 			],
 			TraditionalChinese: [
 				"哈哈！就知道你會這麼說！",
@@ -177,7 +182,8 @@ const AUDIO_DETAIL = [
 				"하하! 그렇게 말할 줄 알았어!",
 				"뭐, 그렇게 시간 여유가 있는 것도 아니니까…….",
 				"슬슬 가보자고! 다음은 저기다!"
-			]
+			],
+			Thai: ["ฮ่าฮ่า! อื้อ กะไว้แล้วละว่าต้องพูดแบบนั้น!","ถ้างั้นจะมาพูดอย่างนี้อยู่ ก็เสียดายเวลา...","งั้นเราไปต่อกันเถอะ! ต่อไปเราไปตรงโน้นกันนะ!"]
 		}
 	}
 ];
@@ -289,7 +295,7 @@ function playVoiceline() {
 			track.play().catch(finish);
 
 			if (dialogBox) {
-				textbox.textContent = dialog[window.selectedLanguage][index];
+				textbox.textContent = getSubtitleText(dialog, window.selectedLanguage, index);
 				textbox.style.opacity = 1;
 			}
 		},
@@ -459,6 +465,16 @@ function setMouse(event) {
 	return { x: ax - canvas.width * positionX, y: ay - canvas.height * positionY };
 }
 
+function getSubtitleText(dialog, language, index) {
+	let text = dialog?.[language]?.[index];
+	if (text == null && language === 'Thai') {
+		language = 'English';
+		text = dialog?.[language]?.[index];
+	}
+	textbox.lang = subtitleLocales[language];
+	return text ?? "";
+}
+
 function updateSubtitleLanguage() {
 	let language = subtitleLanguagePreference;
 	if (language === 'auto') {
@@ -472,6 +488,8 @@ function updateSubtitleLanguage() {
 			language = 'Japanese';
 		} else if (primary === 'ko' || primary === 'korean' || primary === 'koreana') {
 			language = 'Korean';
+		} else if (primary === 'th' || primary === 'thai') {
+			language = 'Thai';
 		} else {
 			language = 'English';
 		}
@@ -481,7 +499,7 @@ function updateSubtitleLanguage() {
 	window.selectedLanguage = language;
 	textbox.lang = subtitleLocales[language];
 	const clip = currentTracks.at(-1);
-	if (dialogBox && clip) textbox.textContent = clip.dialog[language][clip.index];
+	if (dialogBox && clip) textbox.textContent = getSubtitleText(clip.dialog, language, clip.index);
 }
 
 function init() {
