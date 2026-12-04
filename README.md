@@ -1,3 +1,5 @@
+![Mikamo Neru (School) wallpaper preview](assets/loading.jpg)
+
 # Mikamo Neru (School)
 
 A Blue Archive web wallpaper for Wallpaper Engine.
